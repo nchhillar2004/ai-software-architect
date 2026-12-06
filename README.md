@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Software Architect
 
-## Getting Started
+AI Software Architect helps turn a software idea into a complete project plan.
 
-First, run the development server:
+Users can:
+
+- Create an account
+- Enter a project idea
+- Answer four simple questions
+- Generate requirements and architecture
+- View technology options, database design, file structure, roadmap, and SRS
+- Ask AI to update the project plan
+- Save and delete projects
+
+## How It Works
+
+1. Enter an idea.
+2. AI asks four important questions.
+3. Answer the questions.
+4. AI creates the complete project plan.
+5. Review or edit the plan using simple text commands.
+
+## Built With
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- MongoDB and Mongoose
+- Google Gemini API
+- JWT authentication
+- Zod
+
+## Setup
+
+### 1. Clone the project
+
+```bash
+git clone https://github.com/nchhillar2004/ai-software-architect.git
+cd ai-software-architect
+npm install
+```
+
+### 2. Create environment variables
+
+Copy `.env.example` to `.env.local`:
+
+```bash
+cp .env.example .env.local
+```
+
+Add these values:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+GEMINI_API_KEY=your_gemini_api_key
+JWT_SECRET=your_secret_key
+```
+
+Use a strong random value for `JWT_SECRET`.
+
+### 3. Run the app
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+npm start
+```
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+The project can be deployed on Vercel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Add `MONGODB_URI`, `GEMINI_API_KEY`, and `JWT_SECRET` in:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Vercel → Project → Settings → Environment Variables**
 
-## Deploy on Vercel
+For GitHub Actions deployment, add these secrets:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `VERCEL_TOKEN`
+- `VERCEL_ORG_ID`
+- `VERCEL_PROJECT_ID`
